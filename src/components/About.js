@@ -9,10 +9,10 @@ export default function About() {
       <Row className="routeDiv">
         <Col lg={4} className="col-lg-4 profile d-flex flex-column">
           <div>
-            <img src={usrImg} width="100%" height="500px" className="userImg avatar avatar-circle" alt="Jayanth Mogadampalli" />
+            <img src={usrImg} width="100%" height="500px" className="userImg avatar avatar-circle" alt="Jayanth M" />
           </div>
           <div className="potrait-title">
-            <h2>Jayanth Mogadampalli</h2>
+            <h2>Jayanth M</h2>
             <h3>Senior Software Engineer</h3>
             <h3>MoEngage · Bengaluru, India</h3>
           </div>
