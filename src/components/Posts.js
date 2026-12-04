@@ -1,95 +1,41 @@
 import React from 'react';
-import { Media } from 'react-bootstrap';
-import readMe from '../assets/readme.jpeg';
-import newbie from '../assets/newbie.jpeg';
-import csUnderGrad from '../assets/csUnderGrad.jpeg';
-import internPost from '../assets/lifeOfEngineer.jpg';
 import './Posts.scss';
 
+const highlights = [
+  {
+    title: 'Merlin AI Prompt Builder and Campaign Designer',
+    description: 'Built the prompt-builder experience from the ground up, helping marketers create content with 70% less effort, and extended it into an AI-powered campaign design workflow.'
+  },
+  {
+    title: 'Micro Frontend Platform Migration',
+    description: 'Led the migration of campaign creation, editing, analytics, workflows and alerting from a monolithic dashboard to a modular Micro Frontend architecture.'
+  },
+  {
+    title: 'High-Volume Push Campaign Platform',
+    description: 'Modernized a campaign creation flow for a platform processing 400M+ push messages per day, using reusable configuration-driven patterns and preserving backward compatibility.'
+  },
+  {
+    title: 'Analytics and Performance Engineering',
+    description: 'Created reusable Highcharts-based analytics components, upgraded rich-text editing across four products and improved p75 LCP from 4.86s toward a sub-4s target.'
+  },
+  {
+    title: 'Quality, Security and Product Modernization',
+    description: 'Added 100+ Playwright tests, addressed XSS risks with sanitization and input validation, and delivered improvements across Settings, Integrations, Push Templates, Device Insights and Integration Validation.'
+  }
+];
+
 export default function Posts() {
-
-
-	return (
-		<div className="d-flex flex-row flex-wrap posts" id="Posts">
-		<div className="col-lg-4"><h1 className="postsTitle">Recent Posts</h1></div>
-		<div className="d-flex flex-column flex-wrap col-lg-7">
-		<div className="post">
-		<a href='https://medium.com/@jayu6766/four-years-journey-of-Nav.Link-cs-undergrad-with-learning-unlearning-and-relearning-36f30540bc4a' rel="noreferrer" target="_blank">
-		<Media>
-		<img
-		  width={100}
-		  height={100}
-		  className="mr-3"
-		  src={csUnderGrad}
-		  alt="Generic placeholder"
-		/>
-		<Media.Body>
-		  <h3>Four years Journey of a CS Undergrad with Learning,Unlearning and Relearning!!</h3>
-		  <p>
-		  Ultimately career road opens wide and multiple doors opens up to mold you into a precious piece..
-		  </p>
-		</Media.Body>
-	  </Media>
-		</a>
-         </div>	 
-		 <div className="post">
-		 <a href='https://medium.com/@jayu6766/journey-from-Nav.Link-newbie-to-react-developer-5c7b2a8ad17f' rel="noreferrer" target="_blank">
-		 <Media>
-		 <img
-		   width={100}
-		   height={100}
-		   className="mr-3"
-		   src={newbie}
-		   alt="Generic placeholder"
-		 />
-		 <Media.Body>
-		   <h3>Journey from a newbie to React developer!!</h3>
-		   <p>
-		   You are soon going to land in multi-dimensional space if you have choosen to be a developer…
-		   </p>
-		 </Media.Body>
-	   </Media>
-		 </a>
-		  </div>	 
-		  <div className="post">
-		  <a href="https://medium.com/dsc-sastra-deemed-to-be-university/readme-gateway-to-open-source-project-a9afceb04384" rel="noreferrer" target="_blank">
-		  <Media>
-		  <img
-			width={100}
-			height={100}
-			className="mr-3"
-			src={readMe}
-			alt="Generic placeholder"
-		  />
-		  <Media.Body>
-			<h3>README — Gateway to Open-Source Project</h3>
-			<p>
-			Everything begins with a small amount of effort and ultimately hard-work pays off…
-			</p>
-		  </Media.Body>
-		</Media>
-		  </a>
-		  </div>
-		  <div className="post">
-		  <a  href="https://jayanth-mogadampalli.medium.com/life-as-a-software-engineer-intern-juggling-of-emotions-b822b1271fcd" rel="noreferrer" target="_blank">
-		  <Media>
-		  <img
-			width={100}
-			height={100}
-			className="mr-3"
-			src={internPost}
-			alt="Generic placeholder"
-		  />
-		  <Media.Body>
-			<h3>Life as a Software Engineer Intern==Juggling of Emotions</h3>
-			<p>
-			Sometimes when you expect less then you can receive more from your life!
-			</p>
-		  </Media.Body>
-		</Media>
-		  </a>
-		   </div>	  
- 		</div>
-		 </div>
-	)
+  return (
+    <div className="d-flex flex-row flex-wrap posts" id="Posts">
+      <div className="col-lg-4"><h1 className="postsTitle">Selected Engineering Work</h1></div>
+      <div className="d-flex flex-column flex-wrap col-lg-7">
+        {highlights.map((item) => (
+          <div className="post" key={item.title}>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
 }
