@@ -24,7 +24,7 @@ function App() {
   return (
     <div className="mainDiv">
       <Navbar collapseOnSelect expand="lg" className="navbr">
-        <Navbar.Brand href="#about">Jayanth Mogadampalli</Navbar.Brand>
+        <Navbar.Brand href="#about">Jayanth M</Navbar.Brand>
         <Navbar.Toggle aria-controls="responsive-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="ml-auto">
