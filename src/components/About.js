@@ -18,9 +18,9 @@ export default function About() {
           </div>
           <div className="network-icons d-flex flex-row">
             <div><a href="mailto:jayu6766@gmail.com" aria-label="Email Jayanth"><i className="fas fa-envelope big-icon fa-2x"></i></a></div>
-            <div><a href="https://github.com/JayanthMogadampalli" rel="noopener noreferrer" target="_blank" aria-label="GitHub"><i className="fab fa-github big-icon fa-2x"></i></a></div>
+            <div><a href="https://github.com/jayanthm007" rel="noopener noreferrer" target="_blank" aria-label="GitHub"><i className="fab fa-github big-icon fa-2x"></i></a></div>
             <div><a href="https://www.instagram.com/jayanth_mogadampalli/" rel="noopener noreferrer" target="_blank" aria-label="Instagram"><i className="fab fa-instagram big-icon fa-2x"></i></a></div>
-            <div><a href="https://www.linkedin.com/in/jayanth-mogadampalli-096735156/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn"><i className="fab fa-linkedin big-icon fa-2x"></i></a></div>
+            <div><a href="https://www.linkedin.com/in/jayanth-m-096735156/" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn"><i className="fab fa-linkedin big-icon fa-2x"></i></a></div>
           </div>
         </Col>
         <Col lg={8} className="col-lg-8 userInfo">
